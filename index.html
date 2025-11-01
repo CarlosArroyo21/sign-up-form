@@ -1,13 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <script src="script.js" defer></script>
     <title>Sign-up Form</title>
-</head>
-<body>
-    
-</body>
+  </head>
+  <body>
+    <main>
+      <header class="left-container">
+        <article class="logo-container">
+          <img
+            width="80px"
+            src="assets/icon/odin-lined.png"
+            alt="Odin project's logo"
+          />
+          <h1>ODIN</h1>
+        </article>
+        <address>
+          <p>
+            Photo by
+            <a href="https://unsplash.com/@haliewestphoto">Halie West</a>
+            on <a href="https://unsplash.com/">Unsplash</a>
+          </p>
+        </address>
+      </header>
+      <article class="right-content-container">
+        <h4 class="horizontal-margin">
+          This is not a real online service! You know you need something like
+          this in your life to help you realize your deepest dreams. Sign up
+          <em>now</em> to get started.
+        </h4>
+        <h4 class="horizontal-margin">You <em>know</em> you want to</h4>
+        <article class="form-container">
+          <h4>Let's do this!</h4>
+          <section >
+            <form id="signup-form" action="" method="post" class="form-section">
+              <div class="input-container">
+                <label for="first_name">FIRST NAME</label>
+                <input type="text" name="first_name" id="first-name" required/>
+              </div>
+              <div class="input-container">
+                <label for="last_name">LAST NAME</label>
+                <input type="text" name="last_name" id="last-name" required/>
+              </div>
+              <div class="input-container">
+                <label for="email">EMAIL</label>
+                <input type="email" name="email" id="email" />
+              </div>
+              <div class="input-container">
+                <label for="phone_number">PHONE NUMBER</label>
+                <input type="tel" name="phone_number" id="phone-number" />
+              </div>
+
+              <div class="input-container">
+                <label for="password">PASSWORD</label>
+                <input type="password" name="password" id="password" />
+              </div>
+
+              <div class="input-container">
+                <label for="confirm_password">CONFIRM PASSWORD</label>
+                <input
+                  type="password"
+                  name="confirm_password"
+                  id="confirm_password"
+                />
+              </div>
+            </form>
+          </section>
+        </article>
+        <button id="submit-button" type="submit" class="horizontal-margin">Create Account</button>
+        <p class="horizontal-margin">
+          Already have an account? <a href="#">Log in</a>
+        </p>
+      </article>
+    </main>
+  </body>
 </html>

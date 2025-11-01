@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Roboto;
+}
+
+@font-face {
+  font-family: "Norse";
+  font-weight: bold;
+  src: url("assets/fonts/Norse-Bold.otf");
+}
+
+main {
+  display: flex;
+}
+
+.left-container {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+  min-width: 400px;
+  position: relative;
+  background-image: url("assets/images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+address {
+  position: absolute;
+  bottom: 20px;
+  color: white;
+}
+
+address > p > a {
+  color: white;
+}
+
+.logo-container {
+  display: flex;
+  position: absolute;
+  padding: 10px 0px;
+  top: 20%;
+  align-items: center;
+  width: 100%;
+  background-color: rgb(0, 0, 0, 0.5);
+  justify-content: center;
+}
+
+h1 {
+  color: white;
+  font-family: Norse;
+  font-size: 6rem;
+}
+
+h4 {
+  font-size: 1.5rem;
+  max-width: 75%;
+  font-weight: 500;
+}
+
+.horizontal-margin {
+  margin: 0px 48px;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  gap: 24px;
+  padding: 32px 48px;
+  box-shadow: 0px 5px 10px 0px rgba(0, 0, 0, 0.1);
+}
+
+.form-section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  max-width: 70%;
+  gap: 20px 100px;
+}
+
+.input-container {
+  display: flex;
+  flex-direction: column;
+  max-width: 200px;
+}
+
+label {
+  font-weight: 500;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  color: rgb(0, 0, 0, 0.85);
+  margin-bottom: 5px;
+}
+input {
+  height: 30px;
+  padding: 10px;
+  border-radius: 5px;
+  width: 250px;
+  border: 1px solid #e5e7eb;
+  font-size: 1rem;
+}
+
+input:focus {
+  outline: 1px solid #1d4ed8;
+  border: none;
+  box-shadow: 3px 3px 5px 0px rgba(0, 0, 0, 0.3);
+}
+
+input:invalid {
+  outline: 1px solid rgb(179, 19, 19);
+  border: none;
+}
+
+button:hover {
+  box-shadow: 2px 5px 10px 0px rgba(0, 0, 0, 0.3);
+  transition: box-shadow 0.05s ease-in-out;
+}
+
+button:active {
+  box-shadow: none;
+  transition: background-color 0.1s ease-in-out;
+  background-color: #596d4894;
+}
+
+button {
+  width: 250px;
+  height: 55px;
+  border-radius: 10px;
+  border: none;
+  background-color: #596d48;
+  color: white;
+  font-size: 1.2rem;
+  font-weight: 500;
+  box-shadow: 3px 3px 5px 0px rgba(0, 0, 0, 0.3);
+}
+
+p.horizontal-margin {
+  font-size: 1.1rem;
+  color: rgb(0, 0, 0, 1);
+}
+
+p.horizontal-margin > a {
+  color: #596d48;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.right-content-container {
+  display: flex;
+  gap: 34px;
+  flex-direction: column;
+  justify-content: center;
+  flex: 2;
+  height: 100vh;
+  background-color: #f9fafb;
+}
